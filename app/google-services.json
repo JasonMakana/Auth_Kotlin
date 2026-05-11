@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "519084398314",
+    "project_id": "fir-99850",
+    "storage_bucket": "fir-99850.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519084398314:android:4a66f508fb487232a42993",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "519084398314-g3n1j1r428nbuop6l8q1t7385geu78ue.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.authentication",
+            "certificate_hash": "cea1637f8ddafe69441f79fe6c7e45cc4f04362b"
+          }
+        },
+        {
+          "client_id": "519084398314-1imlq3c2uq0h8g6na8a1hdsvm3g1q24d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWB46ZY4GiB0XW9CEHa3iN5lYLH0Vaz-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519084398314-1imlq3c2uq0h8g6na8a1hdsvm3g1q24d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
